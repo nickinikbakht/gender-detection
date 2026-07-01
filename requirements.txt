@@ -1,0 +1,6 @@
+tensorflow>=2.12,<2.16
+opencv-python>=4.7
+cvlib>=0.2.7
+numpy>=1.23
+matplotlib>=3.6
+Pillow>=9.4

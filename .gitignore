@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model artifacts
+*.h5
+pre-trained/
+
+# Data
+data/
+output/
+*.jpg
+*.jpeg
+*.png
+!notebooks/**/*.png
+
+# Training outputs
+training_history.png
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
